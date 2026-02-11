@@ -3,7 +3,7 @@
 I client si connettono passando il token nel campo `auth`:
 
 ```js
-const socket = io({ auth: { token: { token: APP_KEY, stanza: stanzaId, userId } } });
+const socket = io({ auth: { token: APP_KEY, stanza: stanzaId, userId } });
 ```
 
 ## Client → Server
