@@ -1,4 +1,4 @@
-# 🃏 Wiki di Cucu Ridu
+# Wiki di Cucu Ridu
 
 Benvenuto nella wiki ufficiale di **Cucu Ridu** — il gioco di carte multiplayer più irriverente, sconsigliato ai deboli di cuore e assolutamente necessario che tu abbia mai installato.
 
