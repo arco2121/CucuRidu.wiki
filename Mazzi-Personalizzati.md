@@ -90,7 +90,7 @@ Il server non accetta mazzi troppo piccoli — altrimenti la partita dura tre ro
 - **Abbastanza carte-completamento** per tutta la partita. La formula è:
 
 ```
-completamenti >= 36 + (numero_frasi × 3)
+completamenti >= 33 + (numero_frasi × 3)
 ```
 
 Magari fanne qualcosa tipo 51, insomma TANTE!!
