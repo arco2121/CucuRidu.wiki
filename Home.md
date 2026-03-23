@@ -14,7 +14,7 @@ Qui trovi tutto quello che ti serve per giocare, hostare (non necessario !), cre
 
 | Pagina | Cosa trovi |
 |--------|------------|
-| [ Come Giocare](Come-Giocare) | Regole complete, ruoli, turni, punteggio — tutto quello che devi sapere prima di iniziare a distruggere le amicizie |
+| [ Regole](Regole) | Regole complete, ruoli, turni, punteggio — tutto quello che devi sapere prima di iniziare a distruggere le amicizie |
 | [ Installazione](Installazione) | Come far girare il server in locale, su Docker, su Render o su HuggingFace |
 | [ Mazzi Personalizzati](Mazzi-Personalizzati) | Come creare le tue carte, il formato giusto, cosa fare con il simbolo `§` e come caricarle in partita |
 | [ Contribuire al Mazzo Standard](Contribuire-al-Mazzo-Standard) | Come aggiungere carte al mazzo ufficiale senza fare danni |
