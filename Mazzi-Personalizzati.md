@@ -2,7 +2,7 @@ Hai delle carte in testa che vuoi vedere nel gioco? Bene. Questa guida ti spiega
 
 ---
 
-## Struttura di un mazzo
+# Struttura di un mazzo
 
 Un mazzo è composto da due tipi di carte:
 
@@ -13,7 +13,31 @@ Un mazzo è composto da due tipi di carte:
 
 ---
 
-## Creare i file sorgente (TXT)
+# Criteri di compatibilità:
+### Completamenti
+Ogni completamento dovrebbe andare bene in tutte queste frasi:
+- _ è un ottimo rimedio per il cancro
+- Hai mai provato a _ ?
+- Pensare a _ ti farà solo soffrire
+
+### Frasi
+Ogni frase deve essere adatta a questi completamenti:
+- Gerry Scotti
+- I froci
+- Manomettere i freni di una sedia a rotelle
+- Brumotti picchiato nelle periferie
+- La mentalità ISIS
+
+## Regole per scrivere
+- Gli spazi nelle frasi vanno indicati con < _ >
+- Lasciare uno spazio prima e dopo lo spazio vuoto < _ > ma se è seguito da un segno di punteggiatura metterlo attaccato < _.> < _,>
+- NON mettere i punti alla fine delle frasi
+- NON mettere spazi all'inizio e alla fine dei completamenti
+- Se una parola all'inizio della frase deve essere maisucola, mettere <§>x davanti (tipo <§IL SEDICI MARZOO>)
+
+---
+
+# Creare i file sorgente (TXT)
 
 Parti da due file di testo semplice. Come li chiami è importante: devono chiamarsi `NOMEDELMAZZO_frasi.txt` e `NOMEDELMAZZO_completamenti.txt`. Il nome prima del primo `_` diventa il nome del mazzo.
 
@@ -69,7 +93,7 @@ Il simbolo `§` non viene mai visualizzato in gioco — è solo un marcatore int
 
 ---
 
-## Convertire i TXT in JSON
+# Convertire i TXT in JSON
 
 Vai alla pagina **[/creaMazzo](https://cucuridu.web.app/creaMazzo)** sul sito:
 
@@ -82,7 +106,7 @@ Vai alla pagina **[/creaMazzo](https://cucuridu.web.app/creaMazzo)** sul sito:
 
 ---
 
-## Requisiti minimi di un mazzo valido
+# Requisiti minimi di un mazzo valido
 
 Il server non accetta mazzi troppo piccoli — altrimenti la partita dura tre round e tutti si annoiano. Per essere accettato, un mazzo deve avere:
 
@@ -99,7 +123,7 @@ Se non la rispetti, il server rifiuterà il mazzo con un messaggio di errore e n
 
 ---
 
-## Caricare il mazzo in una partita
+# Caricare il mazzo in una partita
 
 1. Nella **lobby**, prima di avviare la partita, il Master apre il pannello **Espansioni**
 2. Scorre fino al tile **"Personalizzati"** e ci clicca
