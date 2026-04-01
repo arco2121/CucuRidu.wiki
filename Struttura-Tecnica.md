@@ -61,7 +61,9 @@ CucuRidu/
 │   │       ├── giocatoreRow.ejs
 │   │       └── giocatorePauseRow.ejs
 │   ├── script/
-│   │   ├── controller.js                # Socket.IO client + gestione eventi
+# Socket.IO client + gestione eventi
+│   │   ├── lobbyController.js
+│   │   ├── lobbyEvents.js
 │   │   ├── GiocatoreInterface.js        # Classe client-side del giocatore
 │   │   ├── index.js
 │   │   ├── join.js
