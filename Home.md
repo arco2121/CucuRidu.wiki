@@ -6,7 +6,7 @@ Qui trovi tutto quello che ti serve per giocare, hostare (non necessario !), cre
 
 > ⚠️ **Avviso sul contenuto**
 >
-> Le carte di Cucu Ridu sono volutamente eccessive, irriverenti e spesso politicamente scorrettissime. È umorismo nero, assurdo, da adulti consapevoli. Se sei facilmente offendibile, questo gioco probabilmente non fa per te. Detto questo — bentornato tra noi.
+> Le carte di Cucu Ridu sono volutamente eccessive, irriverenti e spesso politicamente scorrettissime. È umorismo nero, assurdo, da adulti consapevoli. Se sei facilmente offendibile, questo gioco probabilmente non fa per te. Detto questo... bentornato tra noi.
 
 ---
 
