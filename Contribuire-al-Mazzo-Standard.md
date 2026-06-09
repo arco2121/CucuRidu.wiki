@@ -77,7 +77,7 @@ Lo script legge tutti i file TXT in `ignore/scratch/raw/cards/`, li converte nel
 Prima di aprire una Pull Request, avvia il server in locale e prova a fare una partita:
 
 ```bash
-node app.js
+npm run app
 ```
 
 Controlla che le nuove carte appaiano correttamente in gioco, che le maiuscole vengano gestite bene e che nessun errore appaia in console.
