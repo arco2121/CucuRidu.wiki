@@ -272,9 +272,3 @@ Previene memory leak nel caso di disconnessioni anomale, partite abbandonate e t
 Quando un giocatore si disconnette, il server non lo rimuove immediatamente dalla stanza. Aspetta un timeout configurabile (default: 1 minuto) prima di eliminarlo definitivamente. Durante questo intervallo il giocatore risulta `online: false` ma è ancora presente nella stanza.
 
 La riconnessione sfrutta il middleware Socket.IO: se il client presenta `userId` e `stanzaId` validi negli `auth` della connessione, viene automaticamente reintegrato e riceve un aggiornamento dello stato corrente tramite `emitStatoStanza`.
-
----
-
-## Traduzione automatica
-
-`translationConfig.js` sfrutta la **Translation API** sperimentale (Chrome) per tradurre il DOM in-page nella lingua del browser. La funzione `translateDom()` cammina l'albero dei nodi testuali e traduce in parallelo. È disabilitata di default e attivabile dalle Opzioni; se l'API non è disponibile il pulsante viene disabilitato automaticamente.
