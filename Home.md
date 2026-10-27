@@ -25,6 +25,6 @@ Qui trovi tutto quello che ti serve per giocare, hostare (non necessario !), cre
 
 ## 🔗 Link utili
 
--  **Gioca subito:** [Cucu Ridu](https://cucuridu.web.app)
+-  **Gioca subito:** [Cucu Ridu](https://cucuridu-portal.web.app)
 -  **Repository:** [github.com/arco2121/CucuRidu](https://github.com/arco2121/CucuRidu)
 -  **HuggingFace Space:** [arco2120/cucuridu](https://huggingface.co/spaces/arco2120/cucuridu)
