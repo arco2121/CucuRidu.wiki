@@ -6,19 +6,21 @@ Dalla schermata principale, clicca **"Crea Stanza"**. Ti verrà chiesto di scegl
 
 ### 2. Condividere il codice
 
-In lobby troverai il **codice stanza** — 6 caratteri, tutto maiuscolo, impossibile da sbagliare. Condividilo agli amici tramite il tasto *Condividi* oppure copiandolo e mandandolo nel gruppo. Sì, anche quello gruppo silenzioso da tre anni.
+In lobby troverai il **codice stanza** — 6 lettere, tutto maiuscolo, impossibile da sbagliare. Condividilo agli amici tramite il tasto **Condividi**, mostrando il **QR Code**, oppure copiandolo e mandandolo nel gruppo. Sì, anche quello gruppo silenzioso da tre anni.
 
 ### 3. Unirsi a una stanza
 
 Chi vuole entrare clicca **"Unisciti"** dalla schermata principale, inserisce il codice e sceglie nome e foto profilo. Semplice, immediato, senza registrazione — proprio come dovrebbe essere ogni cosa nella vita.
 
-> ⚠️ Servono **almeno 3 giocatori** per avviare la partita. Meno di tre non è un gruppo, è una conversazione imbarazzante.
+> ⚠️ Servono **almeno 2 giocatori** per avviare la partita, ma il gioco rende molto di più in 4 o più. Da soli non è un gioco, è un monologo.
+
+Ci si può unire a una stanza solo quando è **in attesa** (lobby o pausa tra un round e l'altro), non nel bel mezzo di un round.
 
 ---
 
 ## Il turno di gioco
 
-Ogni partita è composta da una serie di **round**. Il numero di round dipende da quante carte-frase ci sono nel mazzo diviso per il numero di giocatori — quindi più siete, prima finisce, e prima potete iniziare la rivincita.
+Ogni partita è composta da una serie di **round**. Il numero di round dipende da quanti **spazi vuoti** ci sono in totale nelle carte-frase del mazzo, diviso il numero di giocatori (arrotondato per difetto) — quindi più siete, prima finisce, e prima potete iniziare la rivincita.
 
 ### I ruoli nel round
 
@@ -30,15 +32,18 @@ Ogni partita è composta da una serie di **round**. Il numero di round dipende d
 ### Come va un round, passo per passo
 
 ```
-1. L'interrogante clicca "Inizia" (o "Continua" dai round successivi)
+1. L'interrogante clicca "Inizia" (primo round) o "Continua" (round successivi)
 2. Tutti i giocatori ricevono la carta-frase del round
 3. I giocatori (escluso l'interrogante) scelgono le carte dalla mano
-4. Quando tutti hanno risposto, l'interrogante vede le risposte — in forma anonima
-5. L'interrogante sfoglia le risposte con le frecce e sceglie la sua preferita
-6. Viene rivelato chi ha vinto il round
-7. Il vincitore diventa il prossimo interrogante
-8. Si ricomincia — finché non finiscono le carte o la dignità
+4. Tutta la stanza vede chi ha già risposto e chi manca
+5. Quando tutti hanno risposto, l'interrogante vede le risposte — in forma anonima
+6. L'interrogante sfoglia le risposte con le frecce e sceglie la sua preferita
+7. Viene rivelato chi ha vinto il round
+8. Il vincitore diventa il prossimo interrogante
+9. Si ricomincia — finché non finiscono i round o la dignità
 ```
+
+Dalla schermata del vincitore si può **scaricare un'immagine riepilogativa** del round, con la frase e tutte le risposte. Perfetta per ricattare gli amici in un secondo momento.
 
 ---
 
@@ -53,17 +58,20 @@ Contengono una frase con uno o più spazi vuoti `_`. Il numero di `_` indica qua
 > *"_ è buono, ma _ è molto meglio!"* → 2 carte da giocare
 > *"Questo weekend il solito: venerdì sera _, sabato _ e domenica mattina _"* → 3 carte da giocare
 
+Quando una frase ha più spazi, le carte vanno scelte **nell'ordine** in cui vuoi che riempiano gli spazi: la prima carta scelta va nel primo spazio, la seconda nel secondo e così via. Ogni carta mostra il suo numerino.
+
 ### Carte Completamento 🟢
 
-Sono le carte che i giocatori tengono in mano. Contengono parole, frasi o nomi da inserire nella carta-frase. Ogni giocatore ha sempre **12 carte** in mano — dopo aver giocato le sue carte nel round, ne riceve di nuove per rimpiazzarle.
+Sono le carte che i giocatori tengono in mano. Contengono parole, frasi o nomi da inserire nella carta-frase. Ogni giocatore ha sempre **13 carte** in mano — dopo ogni round le mani vengono riportate a 13 pescando dal mazzo. Quando il mazzo finisce, gli scarti vengono rimescolati e rientrano in gioco.
 
 ### La capitalizzazione automatica ✨
 
 Il gioco è abbastanza sveglio da mettere le maiuscole al posto giusto da solo. Funziona così:
 
-- Se la carta viene inserita **a inizio frase** o **dopo un punto**, la prima lettera viene resa maiuscola
+- Se la carta viene inserita **a inizio frase** o **dopo un punto** (o `!` / `?`), la prima lettera viene resa maiuscola
 - Se la carta compare **in mezzo alla frase**, la prima lettera viene resa minuscola
-- Le carte che iniziano con **`§`** sono nomi propri (persone, personaggi, ecc.) — il simbolo non viene visualizzato, ma dice al gioco di trattarle sempre come nomi propri e di formattarle di conseguenza
+- Le carte che iniziano con **`§`** sono nomi propri (persone, personaggi, ecc.) — il simbolo non viene visualizzato, ma dice al gioco di tenere sempre la maiuscola
+- Alcune frasi usano marcatori speciali negli spazi vuoti (per esempio per scrivere il completamento **TUTTO IN MAIUSCOLO**): non li vedrai mai, ma li troverai spiegati in [Mazzi Personalizzati](Mazzi-Personalizzati#i-simboli-speciali)
 
 In pratica non devi preoccuparti di niente — le carte vengono bene qualunque sia la posizione in cui finiscono.
 
@@ -72,16 +80,16 @@ In pratica non devi preoccuparti di niente — le carte vengono bene qualunque s
 ## Punteggio e fine partita
 
 - Chi viene scelto dall'interrogante come risposta migliore guadagna **1 punto** e diventa il prossimo interrogante
-- La partita finisce automaticamente quando le carte-frase sono esaurite
+- La partita finisce automaticamente quando si raggiunge il numero di round previsto
 - Viene mostrata la **classifica finale** con i punti di tutti — il momento di gloria o di vergogna, dipende da come è andata
 
-Il **Master** può anche terminare la partita in anticipo dal menu di pausa, se ad esempio qualcuno deve andare a dormire o semplicemente ha già vinto troppo.
+Il **Master** può anche terminare la partita in anticipo con il tasto **Termina** nella schermata di attesa tra un round e l'altro (il tasto compare solo a lui e solo dopo il primo round), se ad esempio qualcuno deve andare a dormire o semplicemente ha già vinto troppo. A partita finita la stanza viene chiusa.
 
 ---
 
 ## Le espansioni
 
-Prima di avviare il primo round, il Master può aprire il pannello **Espansioni** e scegliere quali mazzi usare nella partita. Si possono combinare più mazzi ufficiali oppure caricare un mazzo personalizzato in formato `.json`.
+Prima di avviare il primo round, il Master può aprire il pannello **Espansioni** e scegliere quali mazzi usare nella partita. Il mazzo **standard** è già selezionato di default. Si possono combinare più mazzi ufficiali oppure caricare uno o più mazzi personalizzati in formato `.json`.
 
 Una volta che la partita è partita, il mazzo non si cambia più — quindi scegli bene.
 
@@ -89,8 +97,28 @@ Una volta che la partita è partita, il mazzo non si cambia più — quindi sceg
 
 ---
 
+## Menu, chat e opzioni
+
+Nella barra in alto durante la partita trovi tre tasti:
+
+| Tasto | Cosa fa |
+|-------|---------|
+| **Ricarica** | Ricarica la pagina (la partita non si perde, vedi sotto) |
+| **Chat** | Chat testuale della stanza, con un contatore dei messaggi non letti |
+| **Menu** (pausa) | Codice stanza, lista dei giocatori, **Esci**, **Opzioni**, **Segnala** e **Suggerisci** |
+
+- **Opzioni:** musica, suoni e vibrazione, ognuno attivabile o disattivabile.
+- **Esci:** lasci la stanza. Le tue carte tornano nel mazzo; se eri l'interrogante il ruolo passa a un altro giocatore, se eri il Master passa il comando a un altro.
+- **Cacciare qualcuno:** nella lista giocatori del menu il Master vede una **X** accanto agli altri giocatori per cacciarli dalla stanza (fantasmi rimasti dentro, gente che non risponde più...). Chi viene cacciato torna alla home.
+- **Segnala:** hai trovato una frase o un completamento sbagliato? Toccalo, aggiungi una nota se vuoi e invia: ce lo ritroviamo scritto e lo sistemiamo.
+- **Suggerisci:** ti è venuta in mente una frase o una carta da mettere nel gioco? Scrivila e inviala (fino a 15 per volta).
+
+---
+
 ## Disconnessioni e riconnessioni
 
-Se un giocatore si disconnette, il server aspetta qualche secondo prima di rimuoverlo. Se si riconnette in tempo, riprende la partita esattamente da dove l'aveva lasciata — sessione inclusa, grazie al token salvato automaticamente.
+Se un giocatore si disconnette, il server non lo butta fuori subito: lo segna come **offline** e aspetta circa **1 minuto** (3 sui server in modalità cluster) prima di rimuoverlo. Se si riconnette in tempo — anche da un altro dispositivo o dopo aver chiuso il browser, grazie al token e al codice salvati automaticamente — riprende la partita esattamente da dove l'aveva lasciata. Basta riaprire il sito: se hai una partita in corso vieni riportato dentro da solo.
 
-Se la stanza scende sotto i 3 giocatori, la partita si mette in pausa nella schermata di attesa finché non ritorna il numero minimo. Se i giocatori rimangono zero e nessuno si riconnette, la stanza viene eliminata automaticamente.
+Se ti perdi un messaggio dal server e ti ritrovi con la schermata rimasta indietro rispetto agli altri, il gioco se ne accorge e ti rimette in pari da solo dopo qualche secondo.
+
+Se la stanza scende sotto il numero minimo di giocatori (2), la partita si mette in pausa nella schermata di attesa finché non ritorna. Se i giocatori rimangono zero e nessuno si riconnette, la stanza viene eliminata automaticamente.
